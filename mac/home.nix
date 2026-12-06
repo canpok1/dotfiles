@@ -22,6 +22,7 @@ in
   # フォントも入れると ~/Library/Fonts/HomeManager/ へ置かれ、OS から選べるようになる
   home.packages = with pkgs; [
     ansible
+    starship
     uv
     hackgen-nf-font # 白源に Nerd Fonts のアイコンを足したもの。ターミナル.app で「HackGen Console NF」等を選ぶ
   ];
@@ -30,6 +31,7 @@ in
   # Nix の保管場所へコピーせず clone を直接指すので、実体の編集は switch なしで反映される
   home.file = {
     ".vimrc".source = config.lib.file.mkOutOfStoreSymlink "${dotfilesDir}/tools/vim/vimrc";
+    ".config/starship.toml".source = config.lib.file.mkOutOfStoreSymlink "${dotfilesDir}/tools/starship/starship.toml";
     ".claude/CLAUDE.md".source = config.lib.file.mkOutOfStoreSymlink "${dotfilesDir}/tools/claude/CLAUDE.md";
     ".claude/settings.json".source = config.lib.file.mkOutOfStoreSymlink "${dotfilesDir}/tools/claude/settings.json";
     ".claude/statusline.sh".source = config.lib.file.mkOutOfStoreSymlink "${dotfilesDir}/tools/claude/statusline.sh";

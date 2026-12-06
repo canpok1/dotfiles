@@ -1,0 +1,4 @@
+# starship（シェルのプロンプト）の設定。https://starship.rs/config/
+# 何も書かない項目は既定の表示になる。既定のアイコンは Nerd Font 前提
+# （mac は home.nix で白源の Nerd Font 版を入れている）
+"$schema" = 'https://starship.rs/config-schema.json'
