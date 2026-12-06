@@ -22,9 +22,9 @@ in
   # フォントも入れると ~/Library/Fonts/HomeManager/ へ置かれ、OS から選べるようになる
   home.packages = with pkgs; [
     ansible
+    hackgen-nf-font # 白源に Nerd Fonts のアイコンを足したもの。ターミナル.app で「HackGen Console NF」等を選ぶ
     starship
     uv
-    hackgen-nf-font # 白源に Nerd Fonts のアイコンを足したもの。ターミナル.app で「HackGen Console NF」等を選ぶ
   ];
 
   # ホームに張る symlink。左がホームからのパス、右が dotfiles 内の実体。

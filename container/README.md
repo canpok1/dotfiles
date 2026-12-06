@@ -7,7 +7,7 @@ git clone https://github.com/canpok1/dotfiles.git ~/dotfiles && ~/dotfiles/conta
 設定ファイルを消してしまったときなどは `container/setup.sh` を再実行すれば展開し直せます。
 起動のたびに作り直される環境なので、Nix は使いません。
 
-- `tools/vim/vimrc` や Claude 個人設定は symlink で展開します。既に同名の実体ファイル/ディレクトリ（symlink でないもの）があれば、上書きせず `<対象>.bak` に退避してから張ります
+- `tools/vim/vimrc`・`tools/starship/starship.toml`・Claude 個人設定は symlink で展開します。既に同名の実体ファイル/ディレクトリ（symlink でないもの）があれば、上書きせず `<対象>.bak` に退避してから張ります
 - シェル設定は symlink で置き換えず、`tools/shell/rc.sh` / `profile.sh` を読み込む管理ブロックを追記します。devcontainer などが先に置いたファイルの内容を活かすためです
 
     ```
