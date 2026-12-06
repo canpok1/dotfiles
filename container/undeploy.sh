@@ -7,9 +7,11 @@ cd "$DOTFILES_DIR" || exit 1
 
 echo ---- dotfiles undeploy start ----
 # dotfiles を指す symlink だけ撤去する（実体ファイルや未デプロイ時は触らない）
-if [ -L ~/.vimrc ] && is_dotfiles_link ~/.vimrc; then
-    unlink_file ~/.vimrc
-fi
+for f in ~/.vimrc ~/.config/starship.toml; do
+    if [ -L "$f" ] && is_dotfiles_link "$f"; then
+        unlink_file "$f"
+    fi
+done
 
 # シェル設定は管理ブロックのみ撤去する（既存ファイル本体は残す）
 for f in ~/.bashrc ~/.zshrc ~/.zprofile ~/.bash_profile; do

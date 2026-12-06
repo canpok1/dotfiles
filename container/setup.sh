@@ -13,6 +13,7 @@ prune_dangling_claude_links
 
 # 左がホームでの配置場所、右が参照先
 link      ~/.vimrc                "$DOTFILES_DIR/tools/vim/vimrc"
+link      ~/.config/starship.toml "$DOTFILES_DIR/tools/starship/starship.toml"
 link      ~/.claude/CLAUDE.md     "$DOTFILES_DIR/tools/claude/CLAUDE.md"
 link      ~/.claude/settings.json "$DOTFILES_DIR/tools/claude/settings.json"
 link      ~/.claude/statusline.sh "$DOTFILES_DIR/tools/claude/statusline.sh"
